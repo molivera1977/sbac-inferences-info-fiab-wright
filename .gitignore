@@ -1,0 +1,9 @@
+.DS_Store
+# Ava: the recorder's working copies and the list it recorded — the site serves kokoro/, never these
+tools/ava-cache/
+tools/ava-lines.json
+ava-cache/
+# the drafts (private notes at the top of each) and the private tools (the real test's numbers, frames, claims and ban
+# list) — never on the public site
+tools/
+drafts/
